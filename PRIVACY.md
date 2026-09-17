@@ -122,7 +122,7 @@ If you have any questions or concerns regarding this Privacy Policy, please cont
 
 **Vladimir Arefev**  
 Email: [code4vlad@gmail.com](mailto:code4vlad@gmail.com)  
-Privacy Policy hosted at: [https://github.com/vladimir-arefyev/privacy-policy/blob/main/README.md](https://github.com/vladimir-arefyev/privacy-policy/blob/main/README.md)
+Privacy Policy hosted at: [https://github.com/vladimir-arefyev/privacy-policy/blob/main/PRIVACY.md](https://github.com/vladimir-arefyev/privacy-policy/blob/main/PRIVACY.md)
 
 ---
 
