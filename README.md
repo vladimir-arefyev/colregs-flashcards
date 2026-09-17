@@ -6,7 +6,7 @@ A mobile flashcard app that prepares sailors for navigation lights and day shape
 
 ## Support
 
-For questions, bug reports, or feedback, please email **[code4vlad@example.com]**.
+For questions, bug reports, or feedback, please email **[code4vlad@gmail.com]**.
 
 When reporting a bug, please include:
 - Your device model and iOS version
@@ -71,7 +71,7 @@ The app uses no analytics SDKs, advertising SDKs, crash reporting services, or t
 To delete all app data, delete the app from your device. All locally stored data is removed with the app.
 
 ### Contact
-For privacy-related questions, contact us at **[code4vlad@example.com]**.
+For privacy-related questions, contact us at **[code4vlad@gmail.com]**.
 
 ---
 
