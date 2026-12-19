@@ -1,129 +1,81 @@
-# Privacy Policy — Sailor's Deck
+# Privacy Policy
 
-**Effective date:** 28 March 2026  
-**Last updated:** 28 March 2026
-
----
+**Sailor's Deck** · Last updated: December 2026
 
 ## 1. Introduction
 
-Welcome to Sailor's Deck ("the App"), a mobile flashcard application designed to help sailors prepare for navigation lights and day shapes exam questions. Sailor's Deck is developed and operated by Vladimir Arefev ("I", "me", or "my").
+Sailor's Deck ("the app") is a free flash card app for navigation lights and day shapes (COLREGS Rules 20–31). It is made and run by Vladimir Arefev ("I", "me"). This policy says what the app stores, what it sends, and what you can do.
 
-This Privacy Policy explains what information is collected, how it is used, and your rights in relation to it. By downloading or using the App, you agree to the practices described in this policy.
+In short: the app collects no personal data. There is no account, no server and no tracking. Everything stays on your phone.
 
----
+## 2. Data the app handles
 
-## 2. Information We Collect
+The app stores the following on your phone only:
 
-### 2.1 Information You Provide
+- Your study progress for each card (box, review dates, number of attempts).
+- Your daily streak and the date of your last session.
+- Your settings: sailing association (RYA, IYT, ISSA or ASA), session size and language.
+- Whether onboarding is finished.
+- Whether the review prompt was shown, and your tip state (whether you tipped, and when you last closed the tip prompt). This only keeps the app from asking too often.
 
-I collect the information you voluntarily provide during onboarding and use of the App:
+This data never leaves your phone. I cannot see it.
 
-- **Sailing association preference** (e.g. RYA, IYT, ISSA, ASA, ICC) — used to display terminology appropriate to your certification body
-- **Session size preference** (number of cards per study session) — used to configure your study sessions
+## 3. Data collected automatically
 
-### 2.2 Information Collected Automatically
+None. The app has no analytics, no advertising and no crash reporting. It does not read your contacts, location, photos or microphone, and it asks for no such permission.
 
-**I do not collect any personal data automatically.** The App does not use analytics SDKs, advertising networks, crash reporting services, or any third-party tracking tools.
+## 4. How the data is used
 
-### 2.3 Study Progress Data
+Only to run the app: to choose which cards to show, to show your progress and streak, and to use the terms of your association. I do not use it for advertising or profiling.
 
-The App stores the following data **locally on your device only**:
+## 5. Storage
 
-- Leitner box state for each flashcard (study progress and review schedule)
-- Daily streak count and last session date
-- Per-category accuracy statistics
-- Onboarding completion status
+The data is kept in the app's private storage on your phone, and it is saved after every answer. It is not sent anywhere.
 
-This data never leaves your device. It is stored using Apple's on-device AsyncStorage and is not transmitted to any server.
+## 6. Network use
 
----
+The app works fully offline. It uses the network only through the store:
 
-## 3. How We Use Your Information
+- **Tips.** You can leave an optional tip. The payment is made by Apple or Google. I do not see your name, card or payment details. Tips unlock nothing: every card is free for everyone.
+- **Review prompt.** The app may ask you to rate it, using the review function of the App Store or Google Play. The store decides whether to show it.
 
-The data stored on your device is used solely to:
+## 7. Feedback by e-mail
 
-- Deliver personalised spaced repetition study sessions
-- Display association-specific terminology on flashcards
-- Track your daily study streak and session progress
-- Show per-category accuracy to help you identify weak areas
-- Resume your progress between sessions
+If you choose to send feedback, the app opens your mail app with a message ready to send. The app sends nothing itself. I receive only what you send, and I use it only to answer you and improve the app.
 
-I do **not** use your data for advertising, profiling, or any purpose beyond the core function of the App.
+## 8. Data sharing
 
----
+I do not share, sell or rent any data. I would give out information only if the law requires it, and I hold no personal data about you to give.
 
-## 4. Data Sharing and Disclosure
+## 9. Permissions
 
-**I do not share, sell, rent, or disclose your data to any third party.**
+The app asks for no special permission. On Android it declares internet access and the Google Play billing permission, which are used only for tips and the review prompt.
 
-The App operates entirely offline. No data is transmitted to any server or external service. There are no third-party SDKs, analytics services, advertising networks, or social integrations embedded in the App.
+## 10. Children
 
-I may disclose information only if required to do so by applicable law or a valid legal process.
+The app has no age limit. It collects no personal data from anyone, children included.
 
----
+## 11. Your choices
 
-## 5. Data Storage and Security
+- **Reset progress** in Settings clears your card progress and your streak. Association, session size and language are kept.
+- **Delete the app** to remove all data from your phone.
+- You can change your association, session size and language at any time in Settings.
 
-All study data is stored locally on your device using Apple's standard on-device storage mechanisms. Data is written after every answer to prevent loss in the event the App is closed unexpectedly.
+There is no account to close and no data on a server to request or delete.
 
-Because no data is transmitted to external servers, there is no network exposure of your information. You can delete all stored data at any time by resetting your progress within the App, or by uninstalling the App.
+## 12. Third-party services
 
----
+The app has no third-party SDKs for analytics, advertising, crash reporting, social sign-in or tracking. Apple App Store and Google Play handle downloads, payments and reviews under their own policies:
+[Apple](https://www.apple.com/legal/privacy/) · [Google](https://policies.google.com/privacy)
 
-## 6. Children's Privacy
+## 13. Changes
 
-The App is not directed at children under the age of 13. I do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through the App, please contact me and I will take steps to delete such information.
+If I change this policy, I will update the date above. Changes that matter will also be noted in the app's release notes.
 
----
+## 14. Contact
 
-## 7. Your Rights and Choices
-
-Because all data is stored locally on your device, you have full control over it at all times.
-
-You can:
-
-- **Reset your progress** — use the reset function within the App to clear all Leitner states and streak data
-- **Delete all data** — uninstall the App to remove all locally stored data from your device
-- **Change your preferences** — update your association and session size settings at any time within the App
-
-There is no account to delete and no server-side data to request, as I hold no personal data about you.
+Vladimir Arefev · code4vlad@gmail.com
 
 ---
-
-## 8. Third-Party Services
-
-The App does not integrate with any third-party services, including but not limited to:
-
-- Analytics platforms (e.g. Google Analytics, Firebase, Mixpanel)
-- Advertising networks (e.g. Google AdMob, Meta Audience Network)
-- Crash reporting services (e.g. Crashlytics, Sentry)
-- Social platforms or sign-in providers
-
-The App does not make network requests during normal use.
-
----
-
-## 9. App Store and Apple
-
-The App is distributed via the Apple App Store. Apple may collect certain data as part of the App Store distribution and device operating system in accordance with [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). I have no control over and am not responsible for data collected by Apple.
-
----
-
-## 10. Changes to This Privacy Policy
-
-I may update this Privacy Policy from time to time. If I make material changes, I will update the "Last updated" date at the top of this policy. I encourage you to review this policy periodically. Continued use of the App after any changes constitutes your acceptance of the updated policy.
-
----
-
-## 11. Contact Us
-
-If you have any questions or concerns regarding this Privacy Policy, please contact me at:
-
-**Vladimir Arefev**  
-Email: [code4vlad@gmail.com](mailto:code4vlad@gmail.com)  
-Privacy Policy hosted at: [https://github.com/vladimir-arefyev/privacy-policy/blob/main/PRIVACY.md](https://github.com/vladimir-arefyev/privacy-policy/blob/main/PRIVACY.md)
-
----
-
-*This privacy policy was prepared for Sailor's Deck by Vladimir Arefev (individual developer) and reflects the App's offline-first, no-account, no-tracking architecture. It is intended to satisfy Apple App Store Review Guidelines requirements, including App Store Connect privacy nutrition label disclosures. Consider having this policy reviewed by a qualified legal professional before publication.*
+Footer: Privacy Policy · Support and FAQ · code4vlad@gmail.com
+iOS 15.1+ · Android 7.0+ · English, Russian, Spanish
